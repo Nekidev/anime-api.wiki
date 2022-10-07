@@ -1,0 +1,1 @@
+![Lolis](https://count.getloli.com/get/@anime-api)
